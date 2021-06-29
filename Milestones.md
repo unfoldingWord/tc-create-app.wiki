@@ -1,4 +1,5 @@
 An online tool for translating, editing, and validating GL helps resources. The GL resources are presented in parallel with the published English source texts so the GL translators can compare to and translate from the published English resources. It opens both markdown and TSV files with the TSV resources displaying the associated scripture and highlighted alignment between the scripture and the resource (TSV feature).
+___
 
 ## Phase 1
 *tc Create 1.0-1.1.x*
