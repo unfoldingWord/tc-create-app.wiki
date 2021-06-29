@@ -1,3 +1,3 @@
 Welcome to the tc-create-app wiki!
 
-Milestones
+[Milestones](https://github.com/unfoldingWord/tc-create-app/wiki/Milestones)
