@@ -48,13 +48,13 @@ The goal of this phase to scale tC Create to be more stable and allow users to t
 
   Users will be able to edit the seven-column TN, SN, and SQ TSVs with tC Create.
 
-- [ ] **OBS TSVs**
+- [ ] **OBS TSVs** (*v.1.5*)
 
   Users will be able to translate OBS TN, TQ, SN, SQ in TSV. 
 
 
 ## Phase 3
-*tc Create 1.5+*
+*tc Create 1.6+*
 Enhancements to the most common workflows.
 
 - [ ] **Performance improvements**
