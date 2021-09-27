@@ -40,7 +40,7 @@ The goal of this phase to scale tC Create to be more stable and allow users to t
 
   Users' data will be retained even after an internet outage or on unreliable connections.
 
-- [ ] **TQ TSVs**
+- [ ] **TQ TSVs** (*v.1.4*)
 
   Users will be able to edit TQs and add and delete rows as needed.
 
@@ -48,7 +48,7 @@ The goal of this phase to scale tC Create to be more stable and allow users to t
 
   Users will be able to edit the seven-column TN, SN, and SQ TSVs with tC Create.
 
-- [ ] **OBS TSVs** (*v.1.5*)
+- [ ] **OBS TSVs** (*v.1.4*)
 
   Users will be able to translate OBS TN, TQ, SN, SQ in TSV. 
 
