@@ -22,7 +22,7 @@ The goal of this phase is to allow users to translate both markdown and TSV reso
 ## Phase 2
 *tc Create 1.2-1.5* 
 
-The goal of this phase to scale tC Create to be more stable and allow users to take greater control over their resources by taking advantage of the latest TSV formats.
+The goal of this phase is to scale tC Create to be more stable and allow users to take greater control over their resources by taking advantage of the latest TSV formats.
 
 - [ ] **Content validation**
 
