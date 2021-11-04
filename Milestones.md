@@ -32,7 +32,7 @@ The goal of this phase is to scale tC Create to be more stable and allow users t
 
   Users will be able to edit TWLs and add and delete rows as needed.
 
-- [ ] **Source from published versions** (*v.1.3*)
+- [x] **Source from published versions** (*v.1.3*)
 
   The English source text will be the latest published version for GL translations. 
 
@@ -44,7 +44,7 @@ The goal of this phase is to scale tC Create to be more stable and allow users t
 
   Users will be able to edit TQs and add and delete rows as needed.
 
-- [ ] **7 Column TSVs**
+- [ ] **7 Column TSVs** (*v. 1.5*)
 
   Users will be able to edit the seven-column TN, SN, and SQ TSVs with tC Create.
 
