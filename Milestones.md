@@ -24,10 +24,6 @@ The goal of this phase is to allow users to translate both markdown and TSV reso
 
 The goal of this phase is to scale tC Create to be more stable and allow users to take greater control over their resources by taking advantage of the latest TSV formats.
 
-- [ ] **Content validation** (*v.1.4*)
-
-  User can run a validation on the current resource and discover various errors within TSV files.
-
 - [x] **TWL TSVs** (*v.1.3*)
 
   Users will be able to edit TWLs and add and delete rows as needed.
@@ -35,6 +31,10 @@ The goal of this phase is to scale tC Create to be more stable and allow users t
 - [x] **Source from published versions** (*v.1.3*)
 
   The English source text will be the latest published version for GL translations. 
+
+- [ ] **Content validation** (*v.1.4*)
+
+  User can run a validation on the current resource and discover various errors within TSV files.
 
 - [ ] **AutoSave** (*v.1.4*)
 
