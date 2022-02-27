@@ -69,6 +69,9 @@ Enhancements to the most common workflows.
 
   Users shouldn't have to search for the current row. After adding, deleting, searching or filtering a row, the view should remain on the currently selected row. 
 
+- [ ] **Better Branch Handling**
+  The app shouldn't create a branch until the user saves their edits, and users should be warned if their branch is out of date. 
+
 ## Phase 4
 
 - [ ] **Switching source versions**
