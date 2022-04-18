@@ -48,10 +48,6 @@ The goal of this phase is to scale tC Create to be more stable and allow users t
 
   Users will be able to edit the seven-column TN, SN, and SQ TSVs with tC Create.
 
-- [ ] **OBS TSVs** (*v.1.4*)
-
-  Users will be able to translate OBS helps - TN, TQ, SN, SQ in TSV. 
-
 
 ## Phase 3
 *tc Create 1.6+*
@@ -78,6 +74,9 @@ Enhancements to the most common workflows.
   The app shouldn't create a branch until the user saves their edits, and users should be warned if their branch is out of date. 
 
 ## Phase 4
+- [ ] **OBS TSVs** (*v.1.4*)
+
+  Users will be able to translate OBS helps - TN, TQ, SN, SQ in TSV. 
 
 - [ ] **Switching source versions**
 
