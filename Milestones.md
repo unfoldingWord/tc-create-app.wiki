@@ -32,15 +32,15 @@ The goal of this phase is to scale tC Create to be more stable and allow users t
 
   The English source text will be the latest published version for GL translations. 
 
-- [ ] **Content validation** (*v.1.4*)
+- [x] **Content validation** (*v.1.4*)
 
   User can run a validation on the current resource and discover various errors within TSV files.
 
-- [ ] **AutoSave** (*v.1.4*)
+- [x] **AutoSave** (*v.1.4*)
 
   Users' data will be retained even after an internet outage or on unreliable connections.
 
-- [ ] **TQ TSVs** (*v.1.4*)
+- [x] **TQ TSVs** (*v.1.4*)
 
   Users will be able to edit TQs and add and delete rows as needed.
 
@@ -50,7 +50,7 @@ The goal of this phase is to scale tC Create to be more stable and allow users t
 
 - [ ] **OBS TSVs** (*v.1.4*)
 
-  Users will be able to translate OBS TN, TQ, SN, SQ in TSV. 
+  Users will be able to translate OBS helps - TN, TQ, SN, SQ in TSV. 
 
 
 ## Phase 3
