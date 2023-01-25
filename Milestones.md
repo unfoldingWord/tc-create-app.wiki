@@ -78,6 +78,9 @@ Enhancements to the most common workflows.
 
   Users will be able to translate OBS helps - TN, TQ, SN, SQ in TSV. 
 
+- [ ] **Pull down, Push up**
+   Allow users to update from master and merge to master without conflicts.
+
 - [ ] **Switching source versions**
 
   The default English version can be specified as the source text by a GL administrator and the user can navigate to other versions if desired.
