@@ -44,7 +44,7 @@ The goal of this phase is to scale tC Create to be more stable and allow users t
 
   Users will be able to edit TQs and add and delete rows as needed.
 
-- [ ] **7 Column TSVs** (*v. 1.5*)
+- [x] **7 Column TSVs** (*v. 1.5*)
 
   Users will be able to edit the seven-column TN, SN, and SQ TSVs with tC Create.
 
@@ -53,28 +53,28 @@ The goal of this phase is to scale tC Create to be more stable and allow users t
 *tc Create 1.6+*
 Enhancements to the most common workflows.
 
-- [ ] **Performance improvements**
+- [x] **Performance improvements**
 
   Currently it takes ~90 seconds to render 100 rows of a TN. This needs to be reduced to ~10s or less.
 
-- [ ] **Chapter and verse navigation**
+- [x] **Chapter and verse navigation**
 
   Users should be able to navigate directly to a chapter and verse in a TSV.
 
-- [ ] **Retaining location of row**
+- [x] **Retaining location of row**
 
   Users shouldn't have to search for the current row. After adding, deleting, searching or filtering a row, the view should remain on the currently selected row. 
 
-- [ ] **Support Reference dropdown**
+- [x] **Support Reference dropdown**
   The app should give a dropdown of all of the TA article names
 
 - [ ] **Cursor navigation improvements**
 
-- [ ] **Better Branch Handling**
+- [x] **Better Branch Handling**
   The app shouldn't create a branch until the user saves their edits, and users should be warned if their branch is out of date. 
 
 ## Phase 4
-- [ ] **OBS TSVs** (*v.1.4*)
+- [x] **OBS TSVs** (*v.1.4*)
 
   Users will be able to translate OBS helps - TN, TQ, SN, SQ in TSV. 
 
@@ -91,6 +91,6 @@ Enhancements to the most common workflows.
 - [ ] **Offline support**
 
   tC Create is enabled to work in an offline manner for an extended period of time. Files can be transferred to other users through the filesystem (email, SD card).
-- [ ] **RTL support**
+- [x] **RTL support**
 
   tC Create RTL languages in a user friendly manner. 
