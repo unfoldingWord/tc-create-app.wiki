@@ -68,7 +68,7 @@ Enhancements to the most common workflows.
 - [x] **Support Reference dropdown**
   The app should give a dropdown of all of the TA article names
 
-- [ ] **Cursor navigation improvements**
+- [x] **Cursor navigation improvements**
 
 - [x] **Better Branch Handling**
   The app shouldn't create a branch until the user saves their edits, and users should be warned if their branch is out of date. 
@@ -78,7 +78,7 @@ Enhancements to the most common workflows.
 
   Users will be able to translate OBS helps - TN, TQ, SN, SQ in TSV. 
 
-- [ ] **Pull down, Push up**
+- [x] **Pull down, Push up**
    Allow users to update from master and merge to master without conflicts.
 
 - [ ] **Switching source versions**
@@ -94,3 +94,5 @@ Enhancements to the most common workflows.
 - [x] **RTL support**
 
   tC Create RTL languages in a user friendly manner. 
+- [ ] **Notes Templates**
+When the user creates a new note, they are offered a pre-written note template based on the support reference the user chooses.
